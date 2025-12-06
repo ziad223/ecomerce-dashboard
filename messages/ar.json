@@ -1,0 +1,435 @@
+{
+  "error": {
+    "pageNotFound": "الصفحة غير موجودة",
+    "pageNotFoundDesc": "عذرًا، الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
+    "backHome": "الذهاب الي الصفحة الرئيسية"
+  },
+
+  "Dashboard": {
+    "home": "الرئيسية",
+    "adminPanel": "لوحة التحكم",
+    "dashboard": "لوحة التحكم",
+    "categories": "الأقسام",
+    "products": "المنتجات",
+    "attributes": "الخصائص",
+    "coupons": "الكوبونات",
+    "notifications": "الإشعارات",
+    "banners": "اللافتات",
+    "settings": "الإعدادات",
+    "searchPlaceholder": "بحث...",
+    "welcome": "مرحباً بعودتك!",
+    "expandSidebar": "توسيع الشريط الجانبي",
+    "collapseSidebar": "طي الشريط الجانبي",
+    "toggleSidebar": "تبديل الشريط الجانبي",
+
+    "dashboardDescription": "هنا يمكنك متابعة أداء المتجر وإدارة جميع الجوانب بسهولة.",
+    "activeUsers": "234 مستخدم نشط",
+    "newProducts": "32 منتج جديد",
+    "pendingOrders": "45 طلب معلق",
+    "fromLastMonth": "من الشهر الماضي",
+
+    "recentOrders": "الطلبات الأخيرة",
+    "last4Orders": "آخر 4 طلبات تمت معالجتها",
+    "topProducts": "المنتجات الأكثر مبيعاً",
+    "top4Products": "أفضل 4 منتجات من حيث المبيعات",
+
+    "customer": "العميل",
+    "amount": "المبلغ",
+    "status": "الحالة",
+    "date": "التاريخ",
+    "items": "منتج",
+    "sales": "مبيع",
+
+    "activeNow": "نشطون الآن",
+    "processing": "معلقة",
+    "lowStock": "منخفض",
+    "activeUsersNow": "مستخدم نشط حالياً",
+    "ordersInProgress": "طلب قيد المعالجة",
+    "needRestocking": "منتج يحتاج إعادة تخزين",
+
+    "electronics": "إلكترونيات",
+    "phones": "هواتف",
+    "headphones": "سماعات",
+    "watches": "ساعات",
+    "cameras": "كاميرات",
+
+    "productLaptop": "جهاز لابتوب ديل XPS 13",
+    "productPhone": "هاتف سامسونج جالكسي S23",
+    "productHeadphones": "سماعات لاسلكية سوني WH-1000XM5",
+    "productSmartwatch": "ساعة ذكية أبل واتش سيريس 8",
+
+    "customerAhmed": "أحمد علي",
+    "customerMohammed": "محمد حسن",
+    "customerFatima": "فاطمة أحمد",
+    "customerKhaled": "خالد عبدالله",
+    "customerSara": "سارة محمد",
+
+    "dateJan15": "15 يناير",
+    "dateJan14": "14 يناير",
+    "dateJan13": "13 يناير"
+  },
+
+  "Navbar": {
+    "search": "بحث",
+    "notifications": "الإشعارات",
+    "viewAllNotifications": "عرض كل الإشعارات",
+    "profile": "الملف الشخصي",
+    "admin": "مدير",
+    "toggleMenu": "تبديل القائمة",
+    "mobileSearch": "بحث في الجوال"
+  },
+
+  "Sidebar": {
+    "home": "الرئيسية",
+    "logout": "تسجيل الخروج",
+    "user": "المستخدم",
+    "administrator": "مدير النظام",
+    "recentActivity": "النشاط الأخير",
+    "systemHealth": "صحة النظام",
+    "storage": "التخزين",
+    "usersOnline": "المستخدمون المتصلون"
+  },
+
+  "Common": {
+    "logout": "تسجيل الخروج",
+    "profile": "الملف الشخصي",
+    "viewAll": "عرض الكل",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "add": "إضافة",
+    "search": "بحث",
+    "filter": "تصفية",
+    "refresh": "تحديث",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "confirm": "تأكيد",
+    "close": "إغلاق",
+    "open": "فتح",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجاح",
+    "warning": "تحذير",
+    "info": "معلومات",
+    "yes": "نعم",
+    "no": "لا",
+    "ok": "موافق"
+  },
+
+  "Language": {
+    "switchToEnglish": "التغيير إلى الإنجليزية",
+    "switchToArabic": "التغيير إلى العربية",
+    "currentLanguage": "اللغة الحالية",
+    "language": "اللغة"
+  },
+
+  "Notifications": {
+    "title": "الإشعارات",
+    "newOrder": "طلب جديد #",
+    "productAdded": "تم إضافة منتج جديد",
+    "systemUpdate": "تحديث النظام متاح",
+    "minutesAgo": "منذ {{count}} دقيقة",
+    "minutesAgo_plural": "منذ {{count}} دقائق",
+    "hoursAgo": "منذ {{count}} ساعة",
+    "hoursAgo_plural": "منذ {{count}} ساعات",
+    "daysAgo": "منذ {{count}} يوم",
+    "daysAgo_plural": "منذ {{count}} أيام",
+    "markAllAsRead": "تحديد الكل كمقروء",
+    "noNotifications": "لا توجد إشعارات"
+  },
+
+  "Pages": {
+    "dashboard": "لوحة التحكم",
+    "categories": "الأقسام",
+    "categoriesDescription": "إدارة أقسام المنتجات",
+    "products": "المنتجات",
+    "productsDescription": "إدارة المنتجات والمخزون",
+    "attributes": "الخصائص",
+    "attributesDescription": "إدارة خصائص المنتجات",
+    "coupons": "الكوبونات",
+    "couponsDescription": "إدارة كوبونات الخصم",
+    "notificationsPage": "الإشعارات",
+    "notificationsDescription": "إدارة الإشعارات والتنبيهات",
+    "banners": "اللافتات",
+    "bannersDescription": "إدارة اللافتات الإعلانية",
+    "settings": "الإعدادات",
+    "settingsDescription": "إعدادات النظام والتطبيق"
+  },
+
+  "Statistics": {
+    "totalSales": "إجمالي المبيعات",
+    "totalOrders": "إجمالي الطلبات",
+    "totalCustomers": "إجمالي العملاء",
+    "totalProducts": "إجمالي المنتجات",
+    "totalUsers": "إجمالي المستخدمين",
+    "revenue": "الإيرادات",
+    "growth": "النمو",
+    "thisMonth": "هذا الشهر",
+    "lastMonth": "الشهر الماضي",
+    "thisYear": "هذا العام",
+    "lastYear": "العام الماضي"
+  },
+
+  "Forms": {
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "address": "العنوان",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "description": "الوصف",
+    "price": "السعر",
+    "quantity": "الكمية",
+    "category": "الفئة",
+    "status": "الحالة",
+    "image": "صورة",
+    "uploadImage": "رفع صورة",
+    "chooseFile": "اختر ملف",
+    "dragAndDrop": "اسحب وأفلت الملف هنا",
+    "required": "مطلوب",
+    "invalidEmail": "بريد إلكتروني غير صالح",
+    "minLength": "يجب أن يكون على الأقل {{min}} أحرف",
+    "maxLength": "يجب ألا يزيد عن {{max}} أحرف",
+    "submit": "إرسال",
+    "reset": "إعادة تعيين"
+  },
+
+  "Tables": {
+    "id": "المعرف",
+    "actions": "الإجراءات",
+    "createdAt": "تاريخ الإنشاء",
+    "updatedAt": "تاريخ التحديث",
+    "noData": "لا توجد بيانات",
+    "rowsPerPage": "صفوف لكل صفحة",
+    "of": "من",
+    "selected": "محدد",
+    "selectAll": "تحديد الكل",
+    "clearSelection": "مسح التحديد"
+  },
+
+  "Status": {
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "pending": "قيد الانتظار",
+    "completed": "مكتمل",
+    "failed": "فشل",
+    "draft": "مسودة",
+    "published": "منشور",
+    "archived": "مؤرشف",
+    "trashed": "محذوف"
+  },
+
+ "Alerts": {
+    "confirmDeleteMessage": "هل أنت متأكد من حذف القسم \"{{name}}\"؟",
+  "confirmDeleteTitle": "Are you sure you want to delete the category \"{name}\"?",
+  "successTitle": "Success",
+  "errorTitle": "Error",
+  "warningTitle": "Warning",
+  "infoTitle": "Information",
+  "confirmDelete": "Are you sure you want to delete?",
+  "deleteSuccess": "Deleted successfully",
+  "saveSuccess": "Saved successfully",
+  "updateSuccess": "Updated successfully",
+  "operationFailed": "Operation failed"
+},
+
+
+  "Settings": {
+    "general": "عام",
+    "appearance": "المظهر",
+    "security": "الأمان",
+    "notifications": "الإشعارات",
+    "language": "اللغة",
+    "timezone": "المنطقة الزمنية",
+    "dateFormat": "تنسيق التاريخ",
+    "timeFormat": "تنسيق الوقت",
+    "theme": "السمة",
+    "light": "فاتح",
+    "dark": "داكن",
+    "auto": "تلقائي",
+    "saveChanges": "حفظ التغييرات",
+    "resetToDefault": "إعادة التعيين إلى الافتراضي"
+  },
+
+  "CategoriesPage": {
+      "searchPlaceholder": "ابحث في الفئات...",
+    "searchAriaLabel": "بحث في الفئات",
+    "clearSearch": "مسح البحث",
+    "filterAriaLabel": "تصفية الفئات",
+    "rowsPerPage": "عدد الصفوف في الصفحة",
+    "rowsPerPageAriaLabel": "عدد الصفوف في الصفحة",
+    "resultsCount": "تم العثور على {count} نتيجة لـ \"{search}\"",
+    "header": "الأقسام",
+    "viewCategory": "عرض القسم",
+ "totalCategories": "إجمالي الأقسام",
+    "mainCategories": "الأقسام الرئيسية",
+    "subCategories": "الأقسام الفرعية",
+    "productsCount": "عدد المنتجات",
+    "parentCategory": "القسم الأب",
+    "status": "الحالة",
+    "createdAt": "تاريخ الإنشاء",
+    "filters": {
+      "all": "الكل",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "rowsPerPage": "عدد الصفوف:",
+       "popular": "شائع"
+    },
+
+    "table": {
+      "name": "الاسم",
+      "description": "الوصف",
+      "parentCategory": "القسم الرئيسي",
+      "productsCount": "عدد المنتجات",
+      "status": "الحالة",
+      "createdAt": "تاريخ الإضافة",
+      "actions": "الإجراءات",
+      "noParent": "بدون قسم رئيسي"
+    },
+
+    "stats": {
+      "totalCategories": "إجمالي الأقسام",
+      "mainCategories": "الأقسام الرئيسية",
+      "subCategories": "الأقسام الفرعية",
+      "totalProducts": "إجمالي المنتجات"
+    },
+
+    "title": "الأقسام",
+    "description": "إدارة أقسام المنتجات والتصنيفات",
+    "addCategory": "إضافة قسم جديد",
+    "searchCategories": "ابحث عن الأقسام...",
+    "categoryName": "اسم القسم",
+    "parentCategoryLabel": "القسم الرئيسي",
+    "editCategory": "تعديل القسم",
+    "deleteCategory": "حذف القسم",
+    "viewProducts": "عرض المنتجات",
+    "noCategories": "لا توجد أقسام",
+
+    "filterBy": "تصفية حسب",
+    "allCategories": "جميع الأقسام",
+    "activeOnly": "النشطة فقط",
+    "inactiveOnly": "غير النشطة فقط",
+    "of": "من",
+    "goToPage": "الذهاب للصفحة",
+
+    "confirmDeleteTitle": "تأكيد الحذف",
+
+    "addCategoryTitle": "إضافة قسم جديد",
+    "editCategoryTitle": "تعديل القسم",
+
+    "categoryForm": {
+      "name": "اسم القسم",
+      "namePlaceholder": "أدخل اسم القسم",
+      "description": "الوصف",
+      "descriptionPlaceholder": "أدخل وصف القسم",
+      "parent": "القسم الرئيسي",
+      "parentPlaceholder": "اختر القسم الرئيسي",
+      "image": "صورة القسم",
+      "status": "الحالة",
+      "save": "حفظ",
+      "cancel": "إلغاء",
+      "chooseImage": "اختر صورة",
+      "dragDrop": "اسحب وأفلت الصورة هنا",
+      "imageSize": "الحجم الأقصى 5MB",
+      "imageTypes": "JPG, PNG, GIF, WebP"
+    }
+  },
+"ProductsPage": {
+    "title": "المنتجات",
+    "description": "إدارة المنتجات والمخزون",
+    "searchPlaceholder": "ابحث عن منتج...",
+    "addProduct": "إضافة منتج",
+    "noResults": "لا توجد نتائج",
+    "table": {
+      "image": "صورة",
+      "name": "اسم المنتج",
+      "price": "السعر",
+      "stock": "الكمية"
+    },
+    "modal": {
+      "addTitle": "إضافة منتج جديد",
+      "editTitle": "تعديل المنتج",
+      "deleteTitle": "حذف المنتج",
+      "deleteMessage": "هل أنت متأكد من حذف هذا المنتج؟",
+      "namePlaceholder": "اسم المنتج",
+      "pricePlaceholder": "السعر",
+      "stockPlaceholder": "الكمية",
+      "add": "إضافة",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "cancel": "إلغاء"
+    }
+  },
+ 
+  "AttributesPage": {
+"title": "الخصائص",
+  "description": "يمكنك إدارة خصائص المنتجات هنا",
+  "searchPlaceholder": "ابحث عن خاصية...",
+  "addAttribute": "إضافة خاصية",
+  "noResults": "لا توجد نتائج",
+  "table": {
+    "name": "الاسم",
+    "value": "القيمة",
+    "actions": "الإجراءات"
+  },
+  "modals": {
+    "addTitle": "إضافة خاصية",
+    "editTitle": "تعديل الخاصية",
+    "deleteTitle": "حذف الخاصية",
+    "name": "الاسم",
+    "value": "القيمة",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "deleteMessage": "هل أنت متأكد أنك تريد حذف {name}؟"
+  }
+  },
+  "CouponsPage": {
+    "title": "الكوبونات",
+    "searchPlaceholder": "ابحث عن كوبون...",
+    "filters": {
+      "all": "الكل",
+      "active": "مفعل",
+      "expired": "منتهي"
+    },
+    "table": {
+      "code": "رمز الكوبون",
+      "discount": "الخصم",
+      "usageLimit": "حد الاستخدام",
+      "status": "الحالة"
+    },
+    "actions": {
+      "edit": "تعديل",
+      "delete": "حذف",
+      "add": "إضافة كوبون"
+    },
+    "noResults": "لا توجد كوبونات",
+    "modals": {
+      "addTitle": "إضافة كوبون",
+      "editTitle": "تعديل الكوبون",
+      "deleteTitle": "حذف الكوبون",
+      "deleteConfirm": "هل أنت متأكد من حذف الكوبون {code}؟",
+      "cancel": "إلغاء",
+      "submitAdd": "إضافة",
+      "submitEdit": "تحديث",
+      "submitDelete": "حذف"
+    }
+  },
+   "NotificationsPage": {
+    "title": "الإشعارات",
+    "searchPlaceholder": "ابحث عن إشعار...",
+    "markAllRead": "تحديد الكل كمقروء",
+    "noNotifications": "لا توجد إشعارات",
+    "columns": {
+      "message": "الرسالة",
+      "date": "التاريخ",
+      "status": "الحالة"
+    },
+    "status": {
+      "read": "مقروء",
+      "unread": "غير مقروء"
+    }
+  }
+}

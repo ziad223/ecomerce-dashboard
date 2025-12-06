@@ -1,0 +1,454 @@
+{
+  "error": {
+    "pageNotFound": "Page Not Found",
+    "pageNotFoundDesc": "Sorry, the page you are looking for does not exist or has been moved.",
+    "backHome": "Go to Home Page"
+  },
+
+  "Dashboard": {
+    "home": "Home",
+    "adminPanel": "Admin Panel",
+    "dashboard": "Dashboard",
+    "categories": "Categories",
+    "products": "Products",
+    "attributes": "Attributes",
+    "coupons": "Coupons",
+    "notifications": "Notifications",
+    "banners": "Banners",
+    "settings": "Settings",
+    "searchPlaceholder": "Search...",
+    "welcome": "Welcome back!",
+    "expandSidebar": "Expand Sidebar",
+    "collapseSidebar": "Collapse Sidebar",
+    "toggleSidebar": "Toggle Sidebar",
+
+    "dashboardDescription": "Here you can track store performance and manage all aspects easily.",
+    "activeUsers": "234 Active Users",
+    "newProducts": "32 New Products",
+    "pendingOrders": "45 Pending Orders",
+    "fromLastMonth": "from last month",
+
+    "recentOrders": "Recent Orders",
+    "last4Orders": "Last 4 processed orders",
+    "topProducts": "Top Selling Products",
+    "top4Products": "Top 4 best-selling products",
+
+    "customer": "Customer",
+    "amount": "Amount",
+    "status": "Status",
+    "date": "Date",
+    "items": "Items",
+    "sales": "Sales",
+
+    "activeNow": "Active Now",
+    "processing": "Processing",
+    "lowStock": "Low Stock",
+    "activeUsersNow": "Active Users Now",
+    "ordersInProgress": "Orders In Progress",
+    "needRestocking": "Needs Restocking",
+
+    "electronics": "Electronics",
+    "phones": "Phones",
+    "headphones": "Headphones",
+    "watches": "Watches",
+    "cameras": "Cameras",
+
+    "productLaptop": "Dell XPS 13 Laptop",
+    "productPhone": "Samsung Galaxy S23",
+    "productHeadphones": "Sony WH-1000XM5 Wireless Headphones",
+    "productSmartwatch": "Apple Watch Series 8",
+
+    "customerAhmed": "Ahmed Ali",
+    "customerMohammed": "Mohammed Hassan",
+    "customerFatima": "Fatima Ahmed",
+    "customerKhaled": "Khaled Abdullah",
+    "customerSara": "Sara Mohamed",
+
+    "dateJan15": "January 15",
+    "dateJan14": "January 14",
+    "dateJan13": "January 13"
+  },
+
+  "Navbar": {
+    "search": "Search",
+    "notifications": "Notifications",
+    "viewAllNotifications": "View All Notifications",
+    "profile": "Profile",
+    "admin": "Admin",
+    "toggleMenu": "Toggle Menu",
+    "mobileSearch": "Mobile Search"
+  },
+
+  "Sidebar": {
+    "home": "Home",
+    "logout": "Logout",
+    "user": "User",
+    "administrator": "Administrator",
+    "recentActivity": "Recent Activity",
+    "systemHealth": "System Health",
+    "storage": "Storage",
+    "usersOnline": "Users Online"
+  },
+
+  "Common": {
+    "logout": "Logout",
+    "profile": "Profile",
+    "viewAll": "View All",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "refresh": "Refresh",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "confirm": "Confirm",
+    "close": "Close",
+    "open": "Open",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Info",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK"
+  },
+
+  "Language": {
+    "switchToEnglish": "Switch to English",
+    "switchToArabic": "Switch to Arabic",
+    "currentLanguage": "Current Language",
+    "language": "Language"
+  },
+
+  "Notifications": {
+    "title": "Notifications",
+    "newOrder": "New Order #",
+    "productAdded": "New product added",
+    "systemUpdate": "System update available",
+    "minutesAgo": "{{count}} minute ago",
+    "minutesAgo_plural": "{{count}} minutes ago",
+    "hoursAgo": "{{count}} hour ago",
+    "hoursAgo_plural": "{{count}} hours ago",
+    "daysAgo": "{{count}} day ago",
+    "daysAgo_plural": "{{count}} days ago",
+    "markAllAsRead": "Mark All as Read",
+    "noNotifications": "No notifications"
+  },
+
+  "Pages": {
+    "dashboard": "Dashboard",
+    "categories": "Categories",
+    "categoriesDescription": "Manage product categories",
+    "products": "Products",
+    "productsDescription": "Manage products & inventory",
+    "attributes": "Attributes",
+    "attributesDescription": "Manage product attributes",
+    "coupons": "Coupons",
+    "couponsDescription": "Manage discount coupons",
+    "notificationsPage": "Notifications",
+    "notificationsDescription": "Manage alerts & notifications",
+    "banners": "Banners",
+    "bannersDescription": "Manage advertising banners",
+    "settings": "Settings",
+    "settingsDescription": "System and application settings"
+  },
+
+  "Statistics": {
+    "totalSales": "Total Sales",
+    "totalOrders": "Total Orders",
+    "totalCustomers": "Total Customers",
+    "totalProducts": "Total Products",
+    "totalUsers": "Total Users",
+    "revenue": "Revenue",
+    "growth": "Growth",
+    "thisMonth": "This Month",
+    "lastMonth": "Last Month",
+    "thisYear": "This Year",
+    "lastYear": "Last Year"
+  },
+
+  "Forms": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "description": "Description",
+    "price": "Price",
+    "quantity": "Quantity",
+    "category": "Category",
+    "status": "Status",
+    "image": "Image",
+    "uploadImage": "Upload Image",
+    "chooseFile": "Choose File",
+    "dragAndDrop": "Drag & drop file here",
+    "required": "Required",
+    "invalidEmail": "Invalid email",
+    "minLength": "Must be at least {{min}} characters",
+    "maxLength": "Must not exceed {{max}} characters",
+    "submit": "Submit",
+    "reset": "Reset"
+  },
+
+  "Tables": {
+    "id": "ID",
+    "actions": "Actions",
+    "createdAt": "Created At",
+    "updatedAt": "Updated At",
+    "noData": "No Data",
+    "rowsPerPage": "Rows per page",
+    "of": "of",
+    "selected": "selected",
+    "selectAll": "Select All",
+    "clearSelection": "Clear Selection"
+  },
+
+  "Status": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "pending": "Pending",
+    "completed": "Completed",
+    "failed": "Failed",
+    "draft": "Draft",
+    "published": "Published",
+    "archived": "Archived",
+    "trashed": "Trashed"
+  },
+
+  "Alerts": {
+     "confirmDeleteTitle": "Are you sure you want to delete the category ",
+    "confirmDeleteMessage": "Are you sure you want to delete category ",
+     
+
+    "successTitle": "Success",
+    "errorTitle": "Error",
+    "warningTitle": "Warning",
+    "infoTitle": "Info",
+    "confirmDelete": "Are you sure you want to delete?",
+    "deleteSuccess": "Deleted successfully",
+    "saveSuccess": "Saved successfully",
+    "updateSuccess": "Updated successfully",
+    "operationFailed": "Operation failed"
+  },
+
+  "Settings": {
+    "general": "General",
+    "appearance": "Appearance",
+    "security": "Security",
+    "notifications": "Notifications",
+    "language": "Language",
+    "timezone": "Timezone",
+    "dateFormat": "Date Format",
+    "timeFormat": "Time Format",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "auto": "Auto",
+    "saveChanges": "Save Changes",
+    "resetToDefault": "Reset to Default"
+  },
+
+  "CategoriesPage": {
+    "searchAriaLabel": "Search categories",
+    "clearSearch": "Clear search",
+    "filterAriaLabel": "Filter categories",
+    "rowsPerPageAriaLabel": "Rows per page",
+    "resultsCount": "Found {count} results for \"{search}\"",
+    "header": "Categories",
+    "viewCategory": "View Category",
+    "totalCategories": "Total categories",
+    "mainCategories": "Main categories",
+    "subCategories": "Sub categories",
+    "productsCount": "Products count",
+    "parentCategory": "Parent category",
+    "status": "Status",
+    "createdAt": "Created at",
+    "filters": {
+      "all": "All",
+      "active": "Active",
+      "inactive": "Inactive",
+      "rowsPerPage": "Rows per page:",
+       "popular": "Popular"
+    },
+
+"Alerts": {
+    "confirmDeleteMessage": "Are you sure you want to delete category \"{{name}}\"?",
+  "confirmDeleteTitle": "Are you sure you want to delete the category \"{name}\"?",
+  "successTitle": "Success",
+  "errorTitle": "Error",
+  "warningTitle": "Warning",
+  "infoTitle": "Information",
+  "confirmDelete": "Are you sure you want to delete?",
+  "deleteSuccess": "Deleted successfully",
+  "saveSuccess": "Saved successfully",
+  "updateSuccess": "Updated successfully",
+  "operationFailed": "Operation failed"
+  },
+    "table": {
+      "name": "Name",
+      "description": "Description",
+      "parentCategory": "Parent Category",
+      "productsCount": "Products Count",
+      "status": "Status",
+      "createdAt": "Created At",
+      "actions": "Actions",
+      "noParent": "No Parent"
+    },
+
+    "stats": {
+      "totalCategories": "Total Categories",
+      "mainCategories": "Main Categories",
+      "subCategories": "Sub-Categories",
+      "totalProducts": "Total Products"
+    },
+
+    "searchPlaceholder": "Search category...",
+    "title": "Categories",
+    "description": "Manage product categories and classifications",
+    "addCategory": "Add New Category",
+    "searchCategories": "Search categories...",
+    "totalCategoriesLabel": "Total Categories",
+    "mainCategoriesLabel": "Main Categories",
+    "subCategoriesLabel": "Sub Categories",
+    "categoryName": "Category Name",
+    "parentCategoryLabel": "Parent Category",
+    "productsCountLabel": "Product Count",
+    "statusLabel": "Status",
+    "createdAtLabel": "Created At",
+    "actionsLabel": "Actions",
+    "editCategory": "Edit Category",
+    "deleteCategory": "Delete Category",
+    "viewProducts": "View Products",
+    "noCategories": "No Categories",
+    "filtersLabel": "Filter By",
+    "allCategories": "All Categories",
+    "activeOnly": "Active Only",
+    "inactiveOnly": "Inactive Only",
+    "rowsPerPage": "Rows Per Page",
+    "of": "of",
+    "goToPage": "Go to page",
+    "confirmDeleteTitle": "Confirm Delete",
+    "deleteSuccess": "Category deleted successfully",
+    "addCategoryTitle": "Add New Category",
+    "editCategoryTitle": "Edit Category",
+
+    "categoryForm": {
+      "name": "Category Name",
+      "namePlaceholder": "Enter category name",
+      "description": "Description",
+      "descriptionPlaceholder": "Enter description",
+      "parent": "Parent Category",
+      "parentPlaceholder": "Choose parent category",
+      "image": "Category Image",
+      "status": "Status",
+      "save": "Save",
+      "cancel": "Cancel",
+      "chooseImage": "Choose Image",
+      "dragDrop": "Drag & drop image here",
+      "imageSize": "Max size 5MB",
+      "imageTypes": "JPG, PNG, GIF, WebP"
+    }
+  },
+    "ProductsPage": {
+    "title": "Products",
+    "description": "Manage products and stock",
+    "searchPlaceholder": "Search product...",
+    "addProduct": "Add Product",
+    "noResults": "No results",
+    "table": {
+      "image": "Image",
+      "name": "Name",
+      "price": "Price",
+      "stock": "Stock"
+    },
+    "modal": {
+      "addTitle": "Add New Product",
+      "editTitle": "Edit Product",
+      "deleteTitle": "Delete Product",
+      "deleteMessage": "Are you sure you want to delete this product?",
+      "namePlaceholder": "Product Name",
+      "pricePlaceholder": "Price",
+      "stockPlaceholder": "Stock",
+      "add": "Add",
+      "edit": "Edit",
+      "delete": "Delete",
+      "cancel": "Cancel"
+    }
+  },
+  "AttributesPage": {
+  "title": "Attributes",
+  "description": "You can manage product attributes here",
+  "searchPlaceholder": "Search attribute...",
+  "addAttribute": "Add Attribute",
+  "noResults": "No results found",
+  "table": {
+    "name": "Name",
+    "value": "Value",
+    "actions": "Actions"
+  },
+  "modals": {
+    "addTitle": "Add Attribute",
+    "editTitle": "Edit Attribute",
+    "deleteTitle": "Delete Attribute",
+    "name": "Name",
+    "value": "Value",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "deleteMessage": "Are you sure you want to delete {name}?"
+  }
+  },
+   "CouponsPage": {
+    "title": "Coupons",
+    "searchPlaceholder": "Search for a coupon...",
+    "filters": {
+      "all": "All",
+      "active": "Active",
+      "expired": "Expired"
+    },
+    "table": {
+      "code": "Coupon Code",
+      "discount": "Discount",
+      "usageLimit": "Usage Limit",
+      "status": "Status"
+    },
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "add": "Add Coupon"
+    },
+    "noResults": "No coupons found",
+    "modals": {
+      "addTitle": "Add Coupon",
+      "editTitle": "Edit Coupon",
+      "deleteTitle": "Delete Coupon",
+      "deleteConfirm": "Are you sure you want to delete the coupon {code}?",
+      "cancel": "Cancel",
+      "submitAdd": "Add",
+      "submitEdit": "Update",
+      "submitDelete": "Delete"
+    }
+  },
+   "NotificationsPage": {
+    "title": "Notifications",
+    "searchPlaceholder": "Search notifications...",
+    "markAllRead": "Mark all as read",
+    "noNotifications": "No notifications",
+    "columns": {
+      "message": "Message",
+      "date": "Date",
+      "status": "Status"
+    },
+    "status": {
+      "read": "Read",
+      "unread": "Unread"
+    }
+  }
+  
+}
