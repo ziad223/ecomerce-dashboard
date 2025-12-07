@@ -8,20 +8,21 @@
   "Dashboard": {
     "home": "الرئيسية",
     "adminPanel": "لوحة التحكم",
-    "dashboard": "لوحة التحكم",
+    "dashboard": " الرئيسية",
     "categories": "الأقسام",
     "products": "المنتجات",
+    "orders" : "الطلبات",
     "attributes": "الخصائص",
     "coupons": "الكوبونات",
     "notifications": "الإشعارات",
-    "banners": "اللافتات",
+    "banners": "البنرات المتحركة",
     "settings": "الإعدادات",
     "searchPlaceholder": "بحث...",
     "welcome": "مرحباً بعودتك!",
     "expandSidebar": "توسيع الشريط الجانبي",
     "collapseSidebar": "طي الشريط الجانبي",
     "toggleSidebar": "تبديل الشريط الجانبي",
-
+    "loyalty-points-transaction" : "معاملة نقاط الولاء",
     "dashboardDescription": "هنا يمكنك متابعة أداء المتجر وإدارة جميع الجوانب بسهولة.",
     "activeUsers": "234 مستخدم نشط",
     "newProducts": "32 منتج جديد",
@@ -152,7 +153,7 @@
     "couponsDescription": "إدارة كوبونات الخصم",
     "notificationsPage": "الإشعارات",
     "notificationsDescription": "إدارة الإشعارات والتنبيهات",
-    "banners": "اللافتات",
+    "banners": "البنرات المتحركة",
     "bannersDescription": "إدارة اللافتات الإعلانية",
     "settings": "الإعدادات",
     "settingsDescription": "إعدادات النظام والتطبيق"
@@ -430,6 +431,140 @@
     "status": {
       "read": "مقروء",
       "unread": "غير مقروء"
+    }
+  },
+  "BannersPage": {
+    "title": "البانرات",
+    "table": {
+      "title": "العنوان",
+      "image": "الصورة",
+      "link": "الرابط",
+      "active": "نشط",
+      "control": "الإجراءات",
+      "emptyTable": "لا توجد بانرات",
+      "button" :"إضافة بانر"
+    },
+    "add": {
+      "title": "إضافة بانر",
+      "button": "إضافة بانر",
+      "cancel": "إلغاء",
+      "save": "إضافة",
+      "active": "نشط",
+      "uploadImage": "انقر لرفع الصورة"
+    },
+    "edit": {
+      "title": "تعديل البانر",
+      "uploadImage": "اضغط لرفع الصورة",
+      "link": "الرابط",
+      "active": "نشط",
+      "cancel": "إلغاء",
+      "save": "حفظ"
+    },
+    "delete": {
+      "title": "حذف البانر",
+      "confirm": "هل أنت متأكد أنك تريد حذف",
+      "cancel": "إلغاء",
+      "delete": "حذف"
+    }
+  },
+  "OrdersPage": {
+    "add": {
+      "title": "إضافة طلب",
+      "customerName": "اسم العميل",
+      "product": "المنتج",
+      "quantity": "الكمية",
+      "pending": "قيد الانتظار",
+      "completed": "مكتمل",
+      "canceled": "ملغى",
+      "cancel": "إلغاء",
+      "save": "إضافة"
+    },
+    "edit": {
+      "title": "تعديل الطلب",
+      "customerName": "اسم العميل",
+      "product": "المنتج",
+      "quantity": "الكمية",
+      "pending": "قيد الانتظار",
+      "completed": "مكتمل",
+      "canceled": "ملغى",
+      "cancel": "إلغاء",
+      "save": "حفظ"
+    },
+    "delete": {
+      "title": "حذف الطلب",
+      "confirm": "هل أنت متأكد أنك تريد حذف",
+      "cancel": "إلغاء",
+      "delete": "حذف"
+    },
+    "table": {
+      "customer": "العميل",
+      "product": "المنتج",
+      "quantity": "الكمية",
+      "status": "الحالة",
+      "date": "التاريخ",
+      "button": "إضافة طلب",
+      "customerName": "العميل",
+      "actions": "الإجراءات",
+      "btn" : "أضافة طلب"
+    }
+  },
+  "LoyaltyPointsTransaction": {
+    "customerName": "اسم العميل",
+    "points": "النقاط",
+    "type": "النوع",
+    "earned": "تم كسبها",
+    "redeemed": "تم استبدالها",
+    "date": "التاريخ",
+    "addTransaction": "إضافة حركة نقاط",
+    "add": "إضافة",
+    "edit": {
+      "title": "تعديل حركة النقاط",
+      "customerName": "اسم العميل",
+      "points": "النقاط",
+      "type": "النوع",
+      "earned": "تم كسبها",
+      "redeemed": "تم استبدالها",
+      "cancel": "إلغاء",
+      "save": "حفظ"
+    },
+    "add": {
+      "title": "إضافة حركة نقاط",
+      "customerName": "اسم العميل",
+      "points": "النقاط",
+      "type": "النوع",
+      "earned": "تم كسبها",
+      "redeemed": "تم استبدالها",
+      "cancel": "إلغاء",
+      "add": "إضافة"
+    },
+    "delete": {
+      "title": "حذف حركة النقاط",
+      "confirm": "هل أنت متأكد من حذف",
+      "cancel": "إلغاء",
+      "delete": "حذف"
+    }
+  },
+   "auth": {
+    "login": {
+      "title": "تسجيل الدخول",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "remember": "تذكرني",
+      "submit": "تسجيل الدخول",
+      "noAccount": "ليس لديك حساب؟",
+      "register": "سجل الآن",
+      "success": "تم تسجيل الدخول بنجاح!",
+      "invalid": "البريد الإلكتروني أو كلمة المرور غير صحيحة!"
+    },
+    "register": {
+      "title": "إنشاء حساب جديد",
+      "name": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "submit": "تسجيل",
+      "haveAccount": "هل لديك حساب بالفعل؟",
+      "login": "تسجيل الدخول"
     }
   }
 }

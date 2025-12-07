@@ -3,14 +3,15 @@ import { NextIntlClientProvider, useTranslations } from "next-intl";
 import Providers from "@/providers/providers";
 import { notFound } from "next/navigation";
 import { locales } from "../../navigation";
-import { getSettings, getServices, getRegisters, getHome } from "@/lib/serverActions";
+import { getSettings } from "@/lib/serverActions";
 import Sidebar from "@/components/sidebar/Sidebar";
 import Navbar from "@/components/navbar";
 import "../../src/globals.css";
+import { headers } from 'next/headers';
 
 export const metadata: Metadata = {
-  title: "لوحة تحكم  ",
-  description: "لوحة تحكم  ",
+  title: "لوحة تحكم",
+  description: "لوحة تحكم",
 };
 
 export default async function RootLayout({
@@ -22,8 +23,12 @@ export default async function RootLayout({
 }) {
   const resolvedParams = await params;
   const { locale: currentLocale } = resolvedParams;
+  
+  const headersList = await headers();
+  const pathname = headersList.get('x-pathname') || '';
 
   console.log("currentLocale", currentLocale);
+  console.log("pathname", pathname);
 
   if (!locales.includes(currentLocale as any)) {
     notFound();
@@ -37,20 +42,16 @@ export default async function RootLayout({
   }
 
   let settingsResponse;
-  let servicesResponse;
-  let registersResponse;
-  let homeResponse;
-
   try {
     settingsResponse = await getSettings(currentLocale);
-    servicesResponse = await getServices(currentLocale);
-    registersResponse = await getRegisters(currentLocale);
-    homeResponse = await getHome(currentLocale);
   } catch (error) {
     console.log(error);
   }
 
   const settings = settingsResponse?.data;
+
+  const isAuthPage = pathname.includes('/login') || 
+                     pathname.includes('/register');
 
   return (
     <NextIntlClientProvider
@@ -59,52 +60,40 @@ export default async function RootLayout({
       timeZone="Asia/Dubai"
     >
       <Providers locale={currentLocale || "en"}>
-        <DashboardContent 
-          locale={currentLocale}
-          settings={settings}
+        <div
+          dir={currentLocale === "ar" ? "rtl" : "ltr"}
+          lang={currentLocale}
+          className="min-h-screen"
         >
-          {children}
-        </DashboardContent>
-      </Providers>
-    </NextIntlClientProvider>
-  );
-}
-
-// مكون داخلي لاستخدام useTranslations
-function DashboardContent({ 
-  children, 
-  locale, 
-  settings 
-}: { 
-  children: React.ReactNode; 
-  locale: string; 
-  settings: any;
-}) {
-  const t = useTranslations();
-
-  return (
-    <div
-      dir={locale === "ar" ? "rtl" : "ltr"}
-      lang={locale}
-      className="min-h-screen bg-gray-100"
-    >
-      <div className="flex h-screen">
-        {/* السايدبار */}
-        <Sidebar locale={locale} />
-        
-        {/* المحتوى الرئيسي */}
-        <div className="flex-1 flex flex-col overflow-hidden">
-          {/* النافبار العلوية */}
-          <Navbar locale={locale} />
-          
-          {/* المحتوى المتغير */}
-          <main className="flex-1 overflow-y-auto p-4 md:p-6 bg-gray-50">
-            <div className="bg-white rounded-lg shadow p-4 md:p-6 min-h-full">
+          {isAuthPage ? (
+            // عرض بدون سايدبار ونافبار لصفحات المصادقة
+            <div className="min-h-screen bg-gray-100">
               {children}
             </div>
-          </main>
+          ) : (
+            // عرض مع سايدبار ونافبار لباقي الصفحات
+            <div className="min-h-screen bg-gray-100">
+              <div className="flex h-screen">
+                {/* السايدبار */}
+                <Sidebar locale={currentLocale} />
+                
+                {/* المحتوى الرئيسي */}
+                <div className="flex-1 flex flex-col overflow-hidden">
+                  {/* النافبار العلوية */}
+                  <Navbar locale={currentLocale} />
+                  
+                  {/* المحتوى المتغير */}
+                  <main className="flex-1 overflow-y-auto p-4 md:p-6 bg-gray-50">
+                    <div className="bg-white rounded-lg shadow p-4 md:p-6 min-h-full">
+                      {children}
+                    </div>
+                  </main>
+                </div>
+              </div>
+            </div>
+          )}
         </div>
-      </div>
-    </div>
+      </Providers>
+    </NextIntlClientProvider>
   );
 }

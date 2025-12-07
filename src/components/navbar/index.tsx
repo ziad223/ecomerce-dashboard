@@ -2,8 +2,9 @@
 
 import React, { useState } from "react";
 import { useTranslations } from "next-intl";
-import { Menu, Search, Bell, User, X } from "lucide-react";
+import { Menu, Bell, User } from "lucide-react";
 import LanguageSelector from "./LanguageSelector";
+import { sidebarControl } from "../sidebar/sidebarControl";
 
 interface DashboardNavbarProps {
   locale: string;
@@ -12,7 +13,6 @@ interface DashboardNavbarProps {
 const Navbar: React.FC<DashboardNavbarProps> = ({ locale }) => {
   const t = useTranslations("Dashboard");
   const tCommon = useTranslations("Common");
-  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
   const [notificationsOpen, setNotificationsOpen] = useState(false);
 
   const notifications = [
@@ -21,6 +21,11 @@ const Navbar: React.FC<DashboardNavbarProps> = ({ locale }) => {
     { id: 3, text: "تحديث النظام متاح", time: "منذ يوم" },
   ];
 
+  // دالة لفتح السايدبار
+  const handleOpenSidebar = () => {
+    sidebarControl.open();
+  };
+
   return (
     <header className={`
       bg-white shadow-sm h-16 px-4 md:px-6 flex items-center justify-between
@@ -28,8 +33,9 @@ const Navbar: React.FC<DashboardNavbarProps> = ({ locale }) => {
       border-b border-gray-200
     `}>
       <div className="flex items-center gap-4">
+        {/* زر المنيو - يشتغل على الموبايل فقط */}
         <button
-          onClick={() => {}}
+          onClick={handleOpenSidebar}
           className="p-2 rounded-lg hover:bg-gray-100 md:hidden"
           aria-label="Toggle sidebar"
         >
@@ -42,30 +48,7 @@ const Navbar: React.FC<DashboardNavbarProps> = ({ locale }) => {
       </div>
       
       <div className="flex items-center gap-4">
-        <div className="relative hidden md:block">
-          <Search 
-            className={`absolute top-1/2 transform -translate-y-1/2 text-gray-400`}
-            size={20} 
-            style={locale === "ar" ? { left: "12px" } : { right: "12px" }}
-          />
-          <input
-            type="text"
-            placeholder={t("searchPlaceholder")}
-            className={`
-              pl-10 pr-4 py-2 bg-gray-100 rounded-lg w-64 focus:outline-none focus:ring-2 focus:ring-blue-500
-              ${locale === "ar" ? "text-right pr-10 pl-4" : "text-left"}
-            `}
-            dir={locale === "ar" ? "rtl" : "ltr"}
-          />
-        </div>
-        
-        <button 
-          className="md:hidden p-2 rounded-lg hover:bg-gray-100"
-          onClick={() => setMobileSearchOpen(true)}
-        >
-          <Search size={20} />
-        </button>
-        
+        {/* زر الإشعارات */}
         <div className="relative">
           <button 
             className="relative p-2 rounded-lg hover:bg-gray-100"
@@ -103,6 +86,7 @@ const Navbar: React.FC<DashboardNavbarProps> = ({ locale }) => {
           )}
         </div>
         
+        {/* بروفايل المستخدم */}
         <div className="flex items-center gap-2 p-2 rounded-lg hover:bg-gray-100 cursor-pointer">
           <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center">
             <User size={16} className="text-blue-600" />
@@ -110,32 +94,11 @@ const Navbar: React.FC<DashboardNavbarProps> = ({ locale }) => {
           <span className="hidden md:inline text-sm font-medium">Admin</span>
         </div>
         
+        {/* محدد اللغة */}
         <div className="hidden md:block">
           <LanguageSelector />
         </div>
       </div>
-      
-      {mobileSearchOpen && (
-        <div className="fixed inset-0 bg-black bg-opacity-50 z-50 flex items-start justify-center p-4">
-          <div className="bg-white rounded-lg w-full max-w-md mt-16 p-4">
-            <div className="flex items-center gap-2 mb-4">
-              <Search size={20} className="text-gray-400" />
-              <input
-                type="text"
-                placeholder={t("searchPlaceholder")}
-                className="flex-1 p-2 border-b focus:outline-none focus:border-blue-500"
-                autoFocus
-              />
-              <button 
-                onClick={() => setMobileSearchOpen(false)}
-                className="p-2 hover:bg-gray-100 rounded"
-              >
-                <X size={20} />
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
     </header>
   );
 };

@@ -11,6 +11,7 @@
     "dashboard": "Dashboard",
     "categories": "Categories",
     "products": "Products",
+    "orders" : "Orders",
     "attributes": "Attributes",
     "coupons": "Coupons",
     "notifications": "Notifications",
@@ -21,7 +22,7 @@
     "expandSidebar": "Expand Sidebar",
     "collapseSidebar": "Collapse Sidebar",
     "toggleSidebar": "Toggle Sidebar",
-
+    "loyalty-points-transaction" : "Loyalty Points",
     "dashboardDescription": "Here you can track store performance and manage all aspects easily.",
     "activeUsers": "234 Active Users",
     "newProducts": "32 New Products",
@@ -448,6 +449,141 @@
     "status": {
       "read": "Read",
       "unread": "Unread"
+    }
+  },
+   "BannersPage": {
+    "title": "Banners",
+    "table": {
+      "title": "Title",
+      "image": "Image",
+      "link": "Link",
+      "active": "Active",
+      "control": "Actions",
+      "emptyTable": "No banners available",
+      "button" :"Add Banner"
+
+    },
+    "add": {
+      "title": "Add Banner",
+      "button": "Add Banner",
+      "cancel": "Cancel",
+      "save": "Add",
+      "active": "Active",
+      "uploadImage": "Click to upload image"
+    },
+    "edit": {
+       "title": "Edit Banner",
+      "uploadImage": "Click to upload image",
+      "link": "Link",
+      "active": "Active",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "delete": {
+      "title": "Delete Banner",
+      "confirm": "Are you sure you want to delete",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    }
+  },
+  "OrdersPage": {
+    "add": {
+      "title": "Add Order",
+      "customerName": "Customer Name",
+      "product": "Product",
+      "quantity": "Quantity",
+      "pending": "Pending",
+      "completed": "Completed",
+      "canceled": "Canceled",
+      "cancel": "Cancel",
+      "save": "Add"
+    },
+    "edit": {
+      "title": "Edit Order",
+      "customerName": "Customer Name",
+      "product": "Product",
+      "quantity": "Quantity",
+      "pending": "Pending",
+      "completed": "Completed",
+      "canceled": "Canceled",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "delete": {
+      "title": "Delete Order",
+      "confirm": "Are you sure you want to delete",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "table": {
+      "customerName": "Customer Name",
+      "product": "Product",
+      "quantity": "Quantity",
+      "status": "Status",
+      "date": "Date",
+      "button": "Add Order",
+      "actions": "Actions",
+      "btn" : "Add Order"
+
+    }
+  },
+  "LoyaltyPointsTransaction": {
+    "customerName": "Customer Name",
+    "points": "Points",
+    "type": "Type",
+    "earned": "Earned",
+    "redeemed": "Redeemed",
+    "date": "Date",
+    "addTransaction": "Add Points Transaction",
+    "add": "Add",
+    "edit": {
+      "title": "Edit Points Transaction",
+      "customerName": "Customer Name",
+      "points": "Points",
+      "type": "Type",
+      "earned": "Earned",
+      "redeemed": "Redeemed",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "add": {
+      "title": "Add Points Transaction",
+      "customerName": "Customer Name",
+      "points": "Points",
+      "type": "Type",
+      "earned": "Earned",
+      "redeemed": "Redeemed",
+      "cancel": "Cancel",
+      "add": "Add"
+    },
+    "delete": {
+      "title": "Delete Points Transaction",
+      "confirm": "Are you sure you want to delete",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    }
+  },
+  "auth": {
+   "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "remember": "Remember me",
+      "submit": "Login",
+      "noAccount": "Don't have an account?",
+      "register": "Register",
+      "success": "Login successful!",
+      "invalid": "Invalid email or password!"
+    },
+    "register": {
+      "title": "Create New Account",
+      "name": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Register",
+      "haveAccount": "Already have an account?",
+      "login": "Login"
     }
   }
   
